@@ -496,3 +496,33 @@ footer { border-top: 1px solid var(--border); margin-top: 40px; }
     border-color:var(--pink);
     color:var(--pink);
 }
+
+/* ---------- project links ---------- */
+.project-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.project-btn {
+  text-decoration: none;
+  color: var(--text);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  padding: 7px 14px;
+  border-radius: var(--radius);
+  font-family: var(--mono);
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.project-btn:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  transform: translateY(-2px);
+}
+
+.project-btn.secondary:hover {
+  border-color: var(--pink);
+  color: var(--pink);
+}
